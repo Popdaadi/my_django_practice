@@ -1,0 +1,15 @@
+from django.shortcuts import render, get_object_or_404
+from .models import Post, Tag   
+
+# Create your views here.
+
+def home(request):
+    all_posts = Post.objects.all()
+    all_tags = Tag.objects.all()
+    return render(request, 'home.html', {'all_posts': all_posts, 'all_tags': all_tags})
+
+def contact(request):
+    return render(request, 'contact.html')
+
+def post(request, id):
+    return render(request, 'post.html')

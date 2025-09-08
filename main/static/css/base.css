@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;   
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* font-family: "poppins", serif; */
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.nav {
+    padding: 1rem;
+    border: red solid 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+.logo img{
+    height: 50px;
+    width:50px;
+    border-radius: 80%;
+}
+
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.link{
+    list-style-type:none;
+}
+
+.link a{
+    font-weight: 500;
+    color: black;
+    text-decoration-line: none;
+}
+
+/* div {
+    box-shadow: 10px 10px 5px;
+} */
+
+.btn-login {
+    all: unset;
+    padding: 6px 16px;
+    height: 32px;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    background-color: rgb(79, 144, 228);
+    border-radius: 15%;
+    
+}
+
+.btn-login:hover {
+    cursor: pointer;
+    background-color: rgb(28, 101, 189);
+    box-shadow: 10px 10px 5px;
+}
+
+.main {
+    border: red solid 1px;
+    flex-grow: 1;
+    padding: 1rem;
+}
+
+.footer {
+    padding: 1rem;
+    border: red solid 1px;
+}
+

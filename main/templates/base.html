@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+
+<head>
+    <meta charset="utf-8">
+    <title>
+        {% block title %} 
+        
+        {% endblock title %}
+    </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <!-- Customized Stylesheet -->
+    <link href="{% static 'css/base.css' %}" rel="stylesheet">
+    {%block css %}
+       
+    {%endblock css%}
+    {% block extrahead %}
+
+    {% endblock extrahead %}
+</head>
+
+<body>
+    <header class="nav">
+        <a href="#" class="logo">
+            <img src="{% static "logo.jpg" %}" />
+        </a>
+        <ul class="nav-link">
+            <li class="link"><a href="#" class="home-link">Home</a></li>
+            <li class="link"><a href="#" class="contact-link">Contact</a></li>
+        </ul>
+        <div>
+            <button  class="btn-login">
+                login
+            </button>
+        </div>    
+    </header>
+    <main class="main">
+        {% block content%}
+
+        {% endblock content%}
+    </main>
+    <footer class='footer'>
+        <h3>my footer</h3>
+    </footer>
+    <!-- Template Javascript -->
+    {% block jsfile%}
+        <script src="js/base.js"></script>
+    {% endblock jsfile%}
+</body>
+</html>
