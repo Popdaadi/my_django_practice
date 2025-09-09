@@ -12,4 +12,5 @@ def contact(request):
     return render(request, 'contact.html')
 
 def post(request, id):
-    return render(request, 'post.html')
+    posts = get_object_or_404(Post, pk=id)
+    return render(request, 'post.html', {'post': posts}) 

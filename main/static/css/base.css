@@ -13,10 +13,11 @@ body {
 
 .nav {
     padding: 1rem;
-    border: red solid 1px;
+    /* border: red solid 1px; */
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: #3a85e7;
 
 }
 
@@ -25,6 +26,7 @@ body {
     height: 50px;
     width:50px;
     border-radius: 80%;
+    border: 1px solid #ddd;
 }
 
 .nav ul{
@@ -53,14 +55,14 @@ body {
     height: 32px;
     color: rgb(255, 255, 255);
     font-weight: 500;
-    background-color: rgb(79, 144, 228);
+    background-color: rgb(79, 228, 146);
     border-radius: 15%;
     
 }
 
 .btn-login:hover {
     cursor: pointer;
-    background-color: rgb(28, 101, 189);
+    background-color: rgb(55, 158, 101)
     box-shadow: 10px 10px 5px;
 }
 
