@@ -1,7 +1,7 @@
 console.log("this is home.js");
 document.addEventListener("DOMContentLoaded", function() {
     const nameSearch = document.querySelector(".input-search");
-    const tag = document.querySelectorAll(".tag");
+    const tags = document.querySelectorAll(".tag");
     const posts = document.querySelectorAll(".post");
 
     const filterPosts = () => {
@@ -22,5 +22,18 @@ document.addEventListener("DOMContentLoaded", function() {
             
         })
     }
+    // tags.forEach(function(tag){
+    //     tag.addEventListener("click", function(){
+    //         const selectedTag = this.getAttribute("data-tag");
+    //         posts.forEach(function(post){
+    //             const projectTags = post.getAttribute("data-tags");
+    //             if (projectTags.includes(selectedTag)){
+    //                 post.style.display = ""; 
+    //             }else{
+    //                 post.style.display = "none";
+    //             }
+    //         })
+    //     })
+    // })
     nameSearch.addEventListener("keyup", filterPosts);
 });

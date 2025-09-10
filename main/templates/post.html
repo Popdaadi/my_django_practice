@@ -15,13 +15,19 @@
 
 
 {% block content%}
-    <p>
-        this is post <br/>
-        {{post.title}}
-    </p>
-    <p>
+<div class="post-detail">
+    <div class="post-detail-post">
+        <h2>{{post.title}}</h2>
         {{ post.details }}
-    </p>
+    </div>
+    
+    <div class="post-detail-image"> 
+       {% for image in post.images.all %}
+        <img src="{{ image.image.url }}" alt="{{ post.title }}" style="width:200px;">
+       {% endfor %}
+
+    </div>
+</div>
 {% endblock content%}
 
 

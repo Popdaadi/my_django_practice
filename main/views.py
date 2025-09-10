@@ -1,5 +1,5 @@
 from django.shortcuts import render, get_object_or_404
-from .models import Post, Tag   
+from .models import Post, Tag, PostImage   
 
 # Create your views here.
 
@@ -13,4 +13,5 @@ def contact(request):
 
 def post(request, id):
     posts = get_object_or_404(Post, pk=id)
-    return render(request, 'post.html', {'post': posts}) 
+    images = PostImage.objects.filter(post=posts)
+    return render(request, 'post.html', {'post': posts, 'image': images}) 

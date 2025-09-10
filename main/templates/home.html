@@ -2,11 +2,12 @@
 {% load static %}
 
 {% block title %} 
-        
+        Home Page
 {% endblock title %}
-{%block css %}
+
+{% block addcss %}
   <link href="{% static 'css/home.css' %}" rel="stylesheet">
-{%endblock css%}
+{% endblock addcss%}
 {% block extrahead %}
 
 {% endblock extrahead %}
@@ -15,12 +16,10 @@
 
 
 {% block content%}
-<h1>
-    this is my home page...
-</h1>
+
 <div class="filter">
     <input type="text" placeholder="search here..." class="input-search"/>
-    <button class="btn-search">search</button>
+     {% comment %} <button class="btn-search">search</button> {% endcomment %}
     <div class="tag-list">
         {% for tag in all_tags %}
             <button class="tag" data-tag="{{tag.name|lower}}">{{tag.name}}</button>
@@ -29,10 +28,11 @@
     <div class="post-list">
         {% for post in all_posts %}
             <div class="post" data-name="{{post.name|lower}}" data-tags="{{post.tag.all|join:', '|lower}}">
-                <h2>{{ post.title }}</h2>
-                <p>{{ post.detail|truncatewords:30 }}</p>
-                <a href="{% url 'post' post.id %}">{{post.title}}...Read more</a>
-                <p>Tags: {{post.tag.all|join:', '}}</p>
+                <h2 class="content h2">{{ post.title }}</h2>
+                <p class="content"> {{ post.details|truncatewords:30 }} </br>
+                    <a href="{% url 'post' post.id %}">...read more</a>
+                </p>
+                <p class="content">Tags:<b> {{post.tag.all|join:', '}}</b></p>
             
             </div>
         {% empty %}

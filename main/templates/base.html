@@ -12,9 +12,9 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <!-- Customized Stylesheet -->
     <link href="{% static 'css/base.css' %}" rel="stylesheet">
-    {%block css %}
+    {%block addcss %}
        
-    {%endblock css%}
+    {%endblock addcss%}
     {% block extrahead %}
 
     {% endblock extrahead %}
@@ -26,8 +26,8 @@
             <img src="{% static "logo.jpg" %}" />
         </a>
         <ul class="nav-link">
-            <li class="link"><a href="#" class="home-link">Home</a></li>
-            <li class="link"><a href="#" class="contact-link">Contact</a></li>
+            <li class="link"><a href="{% url 'home' %}" class="home-link">Home</a></li>
+            <li class="link"><a href="{% url 'contact' %}" class="contact-link">Contact</a></li>
         </ul>
         <div>
             <button  class="btn-login">
@@ -41,7 +41,7 @@
         {% endblock content%}
     </main>
     <footer class='footer'>
-        <h3>my footer</h3>
+        	&copy; 2025 Knight Tech Sevices and Solutions. All rights reserved.
     </footer>
     <!-- Template Javascript -->
     {% block jsfile%}
